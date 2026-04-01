@@ -274,7 +274,12 @@ export default function App() {
         {benchmarks && (
           <div className="card step-card">
             <div className="step-label">Étape 2 — Tes métriques (optionnel)</div>
-            <p className="step-desc">Entre une ou plusieurs valeurs pour te situer sur les benchmarks.</p>
+            <p className="step-desc">
+              {benchmarks?.cvr
+                ? <>La médiane {secteur} est à <strong>{benchmarks.cvr.med}%</strong> de CVR. <strong>Tu es au-dessus ou en dessous ?</strong></>
+                : <>La médiane {secteur} est à <strong>{benchmarks?.cpa?.med} €</strong> de CPA. <strong>Tu es au-dessus ou en dessous ?</strong></>
+              }
+            </p>
             <div className="grid-3">
               {benchmarks.cpa && (
                 <div className="input-group">
