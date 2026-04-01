@@ -1,0 +1,286 @@
+/* ============================================
+   Comparateur Benchmark Secteur — App CSS
+   ============================================ */
+
+/* Header */
+.tool-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.tool-logo {
+  margin-bottom: 24px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tool-title {
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--color-text-heading);
+  margin-bottom: 16px;
+  line-height: 1.15;
+}
+
+.tool-subtitle {
+  font-size: 18px;
+  color: var(--color-text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Steps */
+.step-card {
+  margin-bottom: 24px;
+}
+
+.step-card:hover {
+  transform: none;
+  box-shadow: var(--shadow-card);
+}
+
+.step-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-secondary);
+  margin-bottom: 16px;
+}
+
+.step-desc {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  margin-bottom: 20px;
+}
+
+.step-selects {
+  margin-bottom: 0;
+}
+
+.step-selects .input-group {
+  margin-bottom: 0;
+}
+
+.pmax-warning {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: var(--color-violet-bg);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--color-violet);
+  font-size: 13px;
+  color: #5c57cc;
+}
+
+/* Benchmarks card */
+.benchmarks-card {
+  margin-bottom: 24px;
+}
+
+.benchmarks-card:hover {
+  transform: none;
+}
+
+.benchmarks-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.benchmarks-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-text-heading);
+}
+
+.benchmarks-source {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  font-style: italic;
+}
+
+/* Gauge */
+.gauge-block {
+  margin-bottom: 36px;
+}
+
+.gauge-block:last-child {
+  margin-bottom: 0;
+}
+
+.gauge-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.gauge-label {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text-heading);
+}
+
+.gauge-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  border: 1.5px solid;
+  letter-spacing: 0.03em;
+}
+
+.gauge-track {
+  position: relative;
+  height: 10px;
+  background: var(--color-bg-medium);
+  border-radius: 20px;
+  margin-bottom: 32px;
+}
+
+.gauge-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-primary-light), var(--color-primary));
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+.gauge-marker {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gauge-marker-line {
+  width: 2px;
+  height: 18px;
+  background: var(--color-text-secondary);
+  border-radius: 2px;
+}
+
+.gauge-marker-line--med {
+  background: var(--color-text-heading);
+  height: 22px;
+}
+
+.gauge-marker-line--user {
+  background: var(--color-violet);
+  height: 26px;
+  width: 3px;
+}
+
+.gauge-marker-label {
+  position: absolute;
+  top: calc(100% + 6px);
+  font-size: 10px;
+  color: var(--color-text-secondary);
+  text-align: center;
+  white-space: nowrap;
+  line-height: 1.3;
+}
+
+.gauge-marker-label--med {
+  font-weight: 700;
+  color: var(--color-text-heading);
+}
+
+.gauge-marker-label--user {
+  color: var(--color-violet);
+  font-weight: 700;
+  font-size: 11px;
+}
+
+.gauge-insight {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin-top: 8px;
+  padding: 10px 14px;
+  background: var(--color-bg-light);
+  border-radius: var(--radius-md);
+}
+
+.gauge-insight-warn {
+  color: #e07b00;
+  font-weight: 600;
+}
+
+.gauge-insight-ok {
+  color: var(--color-green);
+  font-weight: 600;
+}
+
+/* CTA block */
+.cta-block {
+  text-align: center;
+  background: var(--color-primary-bg);
+  border: 1px solid var(--color-primary-light);
+  margin-bottom: 24px;
+  padding: 40px 30px;
+}
+
+.cta-block:hover {
+  transform: none;
+}
+
+.cta-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text-heading);
+  margin-bottom: 24px;
+}
+
+.lottie-btn {
+  font-size: 16px;
+  padding: 14px 32px;
+  gap: 10px;
+}
+
+/* Footer */
+.tool-footer {
+  text-align: center;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  padding: 32px 0 0;
+  border-top: 1px solid var(--color-border);
+  margin-top: 24px;
+}
+
+.tool-footer a {
+  color: var(--color-text-heading);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.tool-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tool-title {
+    font-size: 28px;
+  }
+
+  .tool-subtitle {
+    font-size: 15px;
+  }
+
+  .benchmarks-header {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .gauge-track {
+    margin-bottom: 40px;
+  }
+}
