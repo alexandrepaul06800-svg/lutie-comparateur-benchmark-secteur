@@ -163,6 +163,9 @@ export default function App() {
 
   const benchmarks = useMemo(() => secteur ? BENCHMARKS[secteur] : null, [secteur])
 
+  const errCvr = userCvr !== "" && Number(userCvr) > 100 ? "Le CVR ne peut pas dépasser 100%." : null
+  const errCtr = userCtr !== "" && Number(userCtr) > 100 ? "Le CTR ne peut pas dépasser 100%." : null
+
   const hasUserData = userCpa !== "" || userCvr !== "" || userCtr !== ""
 
   const aboveMedian = useMemo(() => {
@@ -297,6 +300,7 @@ export default function App() {
                     max="100"
                     step="0.1"
                   />
+                  {errCvr && <span className="error-msg">{errCvr}</span>}
                 </div>
               )}
               {benchmarks.ctr && (
@@ -311,6 +315,7 @@ export default function App() {
                     max="100"
                     step="0.1"
                   />
+                  {errCtr && <span className="error-msg">{errCtr}</span>}
                 </div>
               )}
             </div>
